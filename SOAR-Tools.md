@@ -1,4 +1,4 @@
-# Panduan Komprehensif TheHive 5.2.15-3 di Virtual Machine
+# Panduan Komprehensif SOAR _Tools_ di Virtual Machine
 ## Persyaratan Sistem Virtual Machine
 <img width="613" alt="new persyaratan" src="https://github.com/user-attachments/assets/7d346adc-8104-4173-9ed0-14718e85ed23" />
 
