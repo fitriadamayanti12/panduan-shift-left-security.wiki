@@ -1,4 +1,4 @@
-# Welcome to the Panduan _Shift Left Security_
+# Panduan _Shift Left Security_
 
 Apa itu _Shift Left Security_?
 
