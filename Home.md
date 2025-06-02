@@ -13,9 +13,9 @@ Pendekatan keamanan yang diterapkan sejak tahap awal dalam siklus pengembangan m
 Di organisasi besar, banyak potensi kerentanan yang mengancam keberlangsungan perusahaan. Selain aplikasi utama, pengembangan perangkat lunak sangat bergantung pada pustaka dan paket open source pihak ketiga yang juga berisiko mengandung celah keamanan. Jika tidak terdeteksi sejak awal, kelemahan ini dapat menyebar hingga tahap build dan deployment, membuka peluang serangan pada aplikasi dan lingkungan pengembangan. Menempatkan keamanan hanya di tahap pengujian akhir membiarkan kerentanan tetap ada sepanjang pipeline. Selain itu, tools pengembangan yang sudah tidak terpakai juga bisa menjadi titik lemah. Pendekatan shift left security membantu keamanan beradaptasi dengan model DevOps, mengelola risiko sejak awal, dan menjadikan keamanan bagian dari desain, sehingga mengurangi biaya dan kompleksitas perbaikan.
 
 
-## Tujuan Shift-Left Security dalam DevSecOps
+## Tujuan _Shift-Left Security_ dalam DevSecOps
 Konsep DevSecOps lahir untuk menyelaraskan kecepatan pengembangan dengan manajemen risiko melalui kolaborasi lintas tim. Shift Left Security menjadi inti dari DevSecOps, mengintegrasikan keamanan sejak fase awal pengembangan. SAST (Static Application Security Testing) berperan di fase Development dan CI untuk memindai kode statis, mendeteksi kerentanan seperti hardcoded secrets atau logika autentikasi yang cacat. Di sisi lain, DAST (Dynamic Application Security Testing) menguji aplikasi yang berjalan di fase Testing dan CD untuk menemukan celah runtime seperti Cross-Site Scripting (XSS). Keduanya saling melengkapi dalam mencegah beban teknis (technical debt) dan memvalidasi keamanan dari perspektif penyerang nyata.
 
 
-## LifeCycle DevSecOps
+## _Lifecycle_ DevSecOps
 ![image](https://github.com/user-attachments/assets/af3ee399-6261-4b2d-82c1-6adc0bdcd959)
