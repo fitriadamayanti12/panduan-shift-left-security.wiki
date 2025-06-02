@@ -21,3 +21,6 @@ Desain pengujian ini menghasilkan peningkatan keamanan signifikan dengan mencega
 Wokflow Pengujian DAST:
 1) Juice Shop: https://github.com/fitriadamayanti12/juice-shop/actions
 2) Blog App: https://github.com/fitriadamayanti12/next-blog-app/actions
+
+## Skenario Pengujian SAST
+![Skenario 1](https://github.com/user-attachments/assets/f7cb143c-2293-430a-b9fb-4966ad0b7adc)
